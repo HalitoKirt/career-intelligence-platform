@@ -1,0 +1,17 @@
+title,description,difficulty,url
+Linux Fundamentals Part 1,Embark on the journey of learning the fundamentals of Linux. Learn to run some of the first essential commands on an interactive terminal.,Info,https://tryhackme.com/room/linuxfundamentalspart1
+Linux Fundamentals Part 2,"Continue your learning Linux journey with part two. You will be learning how to log in to a Linux machine using SSH, how to advance your commands, file system interaction.",Info,https://tryhackme.com/room/linuxfundamentalspart2
+How Websites Work,"To exploit a website, you first need to know how they are created.",Easy,https://tryhackme.com/room/howwebsiteswork
+Linux Fundamentals Part 3,Power-up your Linux skills and get hands-on with some common utilities that you are likely to use day-to-day!,Info,https://tryhackme.com/room/linuxfundamentalspart3
+Putting it all together,Learn how all the individual components of the web work together to bring you access to your favourite web sites.,Easy,https://tryhackme.com/room/puttingitalltogether
+DNS in Detail,Learn how DNS works and how it helps you access internet services.,Easy,https://tryhackme.com/room/dnsindetail
+HTTP in Detail,Learn about how you request content from a web server using the HTTP protocol,Easy,https://tryhackme.com/room/httpindetail
+Windows Fundamentals 1,"In part 1 of the Windows Fundamentals module, we'll start our journey learning about the Windows desktop, the NTFS file system, UAC, the Control Panel, and more..",Info,https://tryhackme.com/room/windowsfundamentals1xbx
+What is Networking?,Begin learning the fundamentals of computer networking in this bite-sized and interactive module.,Info,https://tryhackme.com/room/whatisnetworking
+Intro to LAN,Learn about some of the technologies and designs that power private networks,Info,https://tryhackme.com/room/introtolan
+OSI Model,Learn about the fundamental networking framework that determines the various stages in which data is handled across a network,Info,https://tryhackme.com/room/osimodelzi
+Packets & Frames,Understand how data is divided into smaller pieces and transmitted across a network to another device.,Info,https://tryhackme.com/room/packetsframes
+Extending Your Network,Learn about some of the technologies used to extend networks out onto the Internet and the motivations for this.,Info,https://tryhackme.com/room/extendingyournetwork
+Defensive Security Intro,"Introducing defensive security and related topics, such as Threat Intelligence, SOC, DFIR, Malware Analysis, and SIEM.",Easy,https://tryhackme.com/room/defensivesecurityintro
+Careers in Cyber,Learn about the different careers in cyber security.,Info,https://tryhackme.com/room/careersincyber
+Offensive Security Intro,Hack your first website (legally in a safe environment) and experience an ethical hacker's job.,Easy,https://tryhackme.com/room/offensivesecurityintrokK

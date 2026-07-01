@@ -1,0 +1,126 @@
+page,title,description,difficulty,url
+1,Linux Fundamentals Part 1,Embark on the journey of learning the fundamentals of Linux. Learn to run some of the first essential commands on an interactive terminal.,Info,https://tryhackme.com/room/linuxfundamentalspart1
+1,Linux Fundamentals Part 2,"Continue your learning Linux journey with part two. You will be learning how to log in to a Linux machine using SSH, how to advance your commands, file system interaction.",Info,https://tryhackme.com/room/linuxfundamentalspart2
+1,How Websites Work,"To exploit a website, you first need to know how they are created.",Easy,https://tryhackme.com/room/howwebsiteswork
+1,Linux Fundamentals Part 3,Power-up your Linux skills and get hands-on with some common utilities that you are likely to use day-to-day!,Info,https://tryhackme.com/room/linuxfundamentalspart3
+1,Putting it all together,Learn how all the individual components of the web work together to bring you access to your favourite web sites.,Easy,https://tryhackme.com/room/puttingitalltogether
+1,DNS in Detail,Learn how DNS works and how it helps you access internet services.,Easy,https://tryhackme.com/room/dnsindetail
+1,HTTP in Detail,Learn about how you request content from a web server using the HTTP protocol,Easy,https://tryhackme.com/room/httpindetail
+1,Windows Fundamentals 1,"In part 1 of the Windows Fundamentals module, we'll start our journey learning about the Windows desktop, the NTFS file system, UAC, the Control Panel, and more..",Info,https://tryhackme.com/room/windowsfundamentals1xbx
+1,What is Networking?,Begin learning the fundamentals of computer networking in this bite-sized and interactive module.,Info,https://tryhackme.com/room/whatisnetworking
+1,Intro to LAN,Learn about some of the technologies and designs that power private networks,Info,https://tryhackme.com/room/introtolan
+1,OSI Model,Learn about the fundamental networking framework that determines the various stages in which data is handled across a network,Info,https://tryhackme.com/room/osimodelzi
+1,Packets & Frames,Understand how data is divided into smaller pieces and transmitted across a network to another device.,Info,https://tryhackme.com/room/packetsframes
+1,Extending Your Network,Learn about some of the technologies used to extend networks out onto the Internet and the motivations for this.,Info,https://tryhackme.com/room/extendingyournetwork
+1,Defensive Security Intro,"Introducing defensive security and related topics, such as Threat Intelligence, SOC, DFIR, Malware Analysis, and SIEM.",Easy,https://tryhackme.com/room/defensivesecurityintro
+1,Careers in Cyber,Learn about the different careers in cyber security.,Info,https://tryhackme.com/room/careersincyber
+1,Offensive Security Intro,Hack your first website (legally in a safe environment) and experience an ethical hacker's job.,Easy,https://tryhackme.com/room/offensivesecurityintrokK
+2,Windows Fundamentals 2,"In part 2 of the Windows Fundamentals module, discover more about System Configuration, UAC Settings, Resource Monitoring, the Windows Registry and more..",Info,https://tryhackme.com/room/windowsfundamentals2x0x
+2,Windows Fundamentals 3,"In part 3 of the Windows Fundamentals module, learn about the built-in Microsoft tools that help keep the device secure, such as Windows Updates, Windows Security, BitLocker, and more...",Info,https://tryhackme.com/room/windowsfundamentals3xzx
+2,Wireshark: The Basics,Learn the basics of Wireshark and how to analyse protocols and PCAPs.,Easy,https://tryhackme.com/room/wiresharkthebasics
+2,Active Directory Basics,This room will introduce the basic concepts and functionality provided by Active Directory.,Easy,https://tryhackme.com/room/winadbasics
+2,Windows Command Line,Learn the essential Windows commands.,Easy,https://tryhackme.com/room/windowscommandline
+2,Search Skills,Learn to efficiently search the Internet and use specialized search engines and technical docs.,Easy,https://tryhackme.com/room/searchskills
+2,Nmap: The Basics,"Learn how to use Nmap to discover live hosts, find open ports, and detect service versions.",Easy,https://tryhackme.com/room/nmap
+2,Networking Concepts,Learn about the ISO OSI model and the TCP/IP protocol suite.,Easy,https://tryhackme.com/room/networkingconcepts
+2,Tcpdump: The Basics,"Learn how to use Tcpdump to save, filter, and display packets.",Easy,https://tryhackme.com/room/tcpdump
+2,Networking Essentials,Explore networking protocols from automatic configuration to routing packets to the destination.,Easy,https://tryhackme.com/room/networkingessentials
+2,Networking Core Protocols,Learn about the core TCP/IP protocols.,Easy,https://tryhackme.com/room/networkingcoreprotocols
+2,Networking Secure Protocols,"Learn how TLS, SSH, and VPN can secure your network traffic.",Easy,https://tryhackme.com/room/networkingsecureprotocols
+2,Public Key Cryptography Basics,Discover how public key ciphers such as RSA work and explore their role in applications such as SSH.,Easy,https://tryhackme.com/room/publickeycrypto
+2,Cryptography Basics,Learn the basics of cryptography and symmetric encryption.,Easy,https://tryhackme.com/room/cryptographybasics
+2,Windows PowerShell,"Discover the ""Power"" in PowerShell and learn the basics.",Easy,https://tryhackme.com/room/windowspowershell
+2,Linux Shells,Learn about scripting and the different types of Linux shells.,Easy,https://tryhackme.com/room/linuxshells
+3,Blue,"Deploy & hack into a Windows machine, leveraging common misconfigurations issues.",Easy,https://tryhackme.com/room/blue
+3,Hydra,"Learn about and use Hydra, a fast network logon cracker, to bruteforce and obtain a website's credentials.",Easy,https://tryhackme.com/room/hydra
+3,John the Ripper: The Basics,"Learn how to use John the Ripper, a powerful and adaptable hash-cracking tool.",Easy,https://tryhackme.com/room/johntheripperbasics
+3,Metasploit: Exploitation,"Using Metasploit for scanning, vulnerability assessment and exploitation.",Easy,https://tryhackme.com/room/metasploitexploitation
+3,Metasploit: Introduction,An introduction to the main components of the Metasploit Framework.,Easy,https://tryhackme.com/room/metasploitintro
+3,Metasploit: Meterpreter,"Take a deep dive into Meterpreter, and see how in-memory payloads can be used for post-exploitation.",Easy,https://tryhackme.com/room/meterpreter
+3,Burp Suite: The Basics,An introduction to using Burp Suite for web application pentesting.,Info,https://tryhackme.com/room/burpsuitebasics
+3,Moniker Link (CVE-2024-21413),Leak user's credentials using CVE-2024-21413 to bypass Outlook's Protected View.,Easy,https://tryhackme.com/room/monikerlink
+3,SOC Fundamentals,Learn about the SOC team and their processes.,Easy,https://tryhackme.com/room/socfundamentals
+3,Hashing Basics,Learn about hashing functions and their uses in password verification and file integrity checking.,Easy,https://tryhackme.com/room/hashingbasics
+3,Gobuster: The Basics,"This room focuses on an introduction to Gobuster, an offensive security tool used for enumeration.",Easy,https://tryhackme.com/room/gobusterthebasics
+3,SQLMap: The Basics,Learn about SQL injection and exploit this vulnerability through the SQLMap tool.,Easy,https://tryhackme.com/room/sqlmapthebasics
+3,JavaScript Essentials,Learn how to use JavaScript to add interactivity to a website and understand associated vulnerabilities.,Easy,https://tryhackme.com/room/javascriptessentials
+3,Web Application Basics,"Learn the basics of web applications: HTTP, URLs, request methods, response codes, and headers.",Easy,https://tryhackme.com/room/webapplicationbasics
+3,SQL Fundamentals,Learn how to perform basic SQL queries to retrieve and manage data in a database.,Easy,https://tryhackme.com/room/sqlfundamentals
+3,Shells Overview,Learn about the different types of shells.,Easy,https://tryhackme.com/room/shellsoverview
+4,Junior Security Analyst Intro,Play through a day in the life of a Security Analyst and experience their everyday duties.,Easy,https://tryhackme.com/room/jrsecanalystintrouxo
+4,Introduction to SIEM,Learn the fundamentals of SIEM and explore its features and functionality.,Easy,https://tryhackme.com/room/introtosiem
+4,Security Principles,Learn about the security triad and common security models and principles.,Easy,https://tryhackme.com/room/securityprinciples
+4,Incident Response Fundamentals,Learn how to perform Incident Response in cyber security.,Easy,https://tryhackme.com/room/incidentresponsefundamentals
+4,Logs Fundamentals,Learn what logs are and how to analyze them for effective investigation.,Easy,https://tryhackme.com/room/logsfundamentals
+4,Digital Forensics Fundamentals,Learn about digital forensics and related processes and experiment with a practical example.,Easy,https://tryhackme.com/room/digitalforensicsfundamentals
+4,Firewall Fundamentals,Learn about firewalls and get hands-on with Windows and Linux built-in firewalls.,Easy,https://tryhackme.com/room/firewallfundamentals
+4,IDS Fundamentals,"Learn the fundamentals of IDS, along with the experience of working with Snort.",Easy,https://tryhackme.com/room/idsfundamentals
+4,Vulnerability Scanner Overview,Learn about vulnerability scanners and how they work in a practical scenario.,Easy,https://tryhackme.com/room/vulnerabilityscanneroverview
+4,CyberChef: The Basics,"This room is an introduction to CyberChef, the Swiss Army knife for cyber security professionals.",Easy,https://tryhackme.com/room/cyberchefbasics
+4,CAPA: The Basics,Learn to use CAPA to identify malicious capabilities.,Easy,https://tryhackme.com/room/capabasics
+4,FlareVM: Arsenal of Tools,Learn the arsenal of investigative tools in FlareVM.,Easy,https://tryhackme.com/room/flarevmarsenaloftools
+4,REMnux: Getting Started,Learn how you can use the tools inside the REMnux VM.,Easy,https://tryhackme.com/room/remnuxgettingstarted
+4,Training Impact on Teams,Discover the impact of training on teams and organisations.,Info,https://tryhackme.com/room/training
+4,Humans as Attack Vectors,Understand why and how people are targeted in cyber attacks and how the SOC helps defend them.,Easy,https://tryhackme.com/room/humansattackvectors
+4,SOC Role in Blue Team,"Discover security roles and learn how to advance your SOC career, starting from the L1 analyst.",Easy,https://tryhackme.com/room/socroleinblueteam
+5,MITRE,Explore the various resources that MITRE has made available to the cyber security community.,Medium,https://tryhackme.com/room/mitre
+5,Phishing Analysis Fundamentals,Learn all the components that make up an email.,Easy,https://tryhackme.com/room/phishingemails1tryoe
+5,Pyramid Of Pain,Learn what the Pyramid of Pain is and how it ranks indicators by how painful they are for an adversary to change.,Easy,https://tryhackme.com/room/pyramidofpainax
+5,Cyber Kill Chain,The Cyber Kill Chain framework is designed for identification and prevention of the network intrusions. You will learn what the adversaries need to do in order to achieve their goals.,Easy,https://tryhackme.com/room/cyberkillchainzmt
+5,Elastic Stack: The Basics,Understand how SOC analysts use the Elastic Stack (ELK) for log investigations.,Medium,https://tryhackme.com/room/investigatingwithelk101
+5,Unified Kill Chain,"The Unified Kill Chain is a framework which establishes the phases of an attack, and a means of identifying and mitigating risk to IT assets.",Easy,https://tryhackme.com/room/unifiedkillchain
+5,Introduction to SOAR,"Learn the concepts and methodology surrounding security orchestration, automation, and response.",Medium,https://tryhackme.com/room/soar
+5,Splunk: The Basics,Understand how SOC analysts use Splunk for log investigations.,Easy,https://tryhackme.com/room/splunk101
+5,Eviction,Unearth the monster from under your bed.,Easy,https://tryhackme.com/room/eviction
+5,Summit,Can you chase a simulated adversary up the Pyramid of Pain until they finally back down?,Easy,https://tryhackme.com/room/summit
+5,SOC L1 Alert Triage,Learn more about SOC alerts and build a systematic approach to efficiently triaging them.,Easy,https://tryhackme.com/room/socl1alerttriage
+5,SOC L1 Alert Reporting,"Learn how to properly report, escalate, and communicate about high-risk SOC alerts.",Easy,https://tryhackme.com/room/socl1alertreporting
+5,SOC Workbooks and Lookups,Discover useful corporate resources to help you structure and simplify L1 alert triage.,Easy,https://tryhackme.com/room/socworkbookslookups
+5,SOC Metrics and Objectives,Explore key metrics driving SOC effectiveness and discover ways to improve them.,Easy,https://tryhackme.com/room/socmetricsobjectives
+5,Systems as Attack Vectors,"Learn how attackers exploit vulnerable and misconfigured systems, and how you can protect them.",Easy,https://tryhackme.com/room/systemsattackvectors
+5,Introduction to EDR,Learn the fundamentals of EDR and explore its features and working.,Easy,https://tryhackme.com/room/introductiontoedrs
+6,Phishing Analysis Tools,Learn the tools used to aid an analyst to investigate suspicious emails.,Easy,https://tryhackme.com/room/phishingemails3tryoe
+6,Phishing Emails in Action,Learn the different indicators of phishing attempts by examining actual phishing emails.,Easy,https://tryhackme.com/room/phishingemails2rytmuv
+6,Phishing Prevention,Learn how to defend against phishing emails.,Easy,https://tryhackme.com/room/phishingemails4gkxh
+6,The Greenholt Phish,Use the knowledge attained to analyze a malicious email.,Easy,https://tryhackme.com/room/phishingemails5fgjlzxc
+6,Snort,"Learn how to use Snort to detect real-time threats, analyse recorded traffic files and identify anomalies.",Medium,https://tryhackme.com/room/snort
+6,NetworkMiner,Learn how to use NetworkMiner to analyse recorded traffic files and practice network forensics activities.,Easy,https://tryhackme.com/room/networkminer
+6,Wireshark: Packet Operations,Learn the fundamentals of packet analysis with Wireshark and how to find the needle in the haystack!,Easy,https://tryhackme.com/room/wiresharkpacketoperations
+6,Wireshark: Traffic Analysis,Learn the basics of traffic analysis with Wireshark and how to find anomalies on your network!,Medium,https://tryhackme.com/room/wiresharktrafficanalysis
+6,Snapped Phish-ing Line,"Apply learned skills to probe malicious emails and URLs, exposing a vast phishing campaign.",Easy,https://tryhackme.com/room/snappedphishingline
+6,Web Security Essentials,"Learn how the web works, common website security risks, and protections for a safer internet.",Easy,https://tryhackme.com/room/websecurityessentials
+6,Network Discovery Detection,"Understand how attackers discover assets in a network, and how to detect that activity.",Medium,https://tryhackme.com/room/networkdiscoverydetection
+6,Detecting Web Attacks,Explore web attacks and detection methods through log and network traffic analysis.,Easy,https://tryhackme.com/room/detectingwebattacks
+6,Man-in-the-Middle Detection,"Learn what MITM attack is, and how to identify the footprints of this attack in the network traffic.",Easy,https://tryhackme.com/room/mitmdetection
+6,Network Security Essentials,Learn about key aspects of network security essentials and how to monitor and protect against adversaries.,Easy,https://tryhackme.com/room/networksecurityessentials
+6,Network Traffic Basics,"Learn what network analysis is, why it is essential, how to collect network traffic and which tools are available",Easy,https://tryhackme.com/room/networktrafficbasics
+6,Data Exfiltration Detection,Learn how to detect data exfiltration attempts in various network channels.,Medium,https://tryhackme.com/room/dataexfildetection
+7,Intro to Malware Analysis,What to do when you run into a suspected malware.,Medium,https://tryhackme.com/room/intromalwareanalysis
+7,Intro to Cyber Threat Intel,"Introducing cyber threat intelligence and related topics, such as relevant standards and frameworks.",Easy,https://tryhackme.com/room/cyberthreatintel
+7,Windows Logging for SOC,Start your Windows monitoring journey by learning how to use system logs to detect threats.,Easy,https://tryhackme.com/room/windowsloggingforsoc
+7,Windows Threat Detection 1,Explore common Initial Access methods on Windows and learn how to detect them.,Medium,https://tryhackme.com/room/windowsthreatdetection1
+7,Windows Threat Detection 2,Discover how to detect and analyze the first steps of threat actors after breaching Windows.,Medium,https://tryhackme.com/room/windowsthreatdetection2
+7,Detecting Web Shells,"Explore web shell detection by analyzing logs, file systems, and network traffic.",Easy,https://tryhackme.com/room/detectingwebshells
+7,File and Hash Threat Intel,This room seeks to teach on enriching file and hash artefacts using threat intelligence.,Easy,https://tryhackme.com/room/fileandhashthreatintel
+7,Windows Threat Detection 3,Learn how threat actors manage to maintain access to the breached Windows hosts.,Medium,https://tryhackme.com/room/windowsthreatdetection3
+7,Linux Logging for SOC,Explore key Linux log sources and learn how to use them in your SOC triage.,Easy,https://tryhackme.com/room/linuxloggingforsoc
+7,Linux Threat Detection 1,Explore how attackers break into Linux systems and how you can detect this in logs.,Medium,https://tryhackme.com/room/linuxthreatdetection1
+7,Malware Classification,"Learn how to identify, classify, and understand common types of malware.",Easy,https://tryhackme.com/room/malwareclassification
+7,Detecting Web DDoS,"Explore denial-of-service attacks, detection techniques, and strategies for protection.",Easy,https://tryhackme.com/room/detectingwebddos
+7,Linux Threat Detection 2,Explore the first actions of attackers after breaching a Linux server and learn how to detect them.,Medium,https://tryhackme.com/room/linuxthreatdetection2
+7,Shadow Trace,"Analyse a suspicious file, uncover hidden clues, and trace the source of the infection.",Easy,https://tryhackme.com/room/shadowtrace
+7,Linux Threat Detection 3,Cover the last stages of attacks on Linux and learn how they look in system logs.,Medium,https://tryhackme.com/room/linuxthreatdetection3
+7,Living Off the Land Attacks,Learn to detect and analyse Living Off the Land attacks using trusted Windows tools.,Easy,https://tryhackme.com/room/livingoffthelandattacks
+8,ItsyBitsy,Put your ELK knowledge together and investigate an incident.,Medium,https://tryhackme.com/room/itsybitsy
+8,Benign,Challenge room to investigate a compromised host.,Medium,https://tryhackme.com/room/benign
+8,Tempest,You are tasked to conduct an investigation from a workstation affected by a full attack chain.,Medium,https://tryhackme.com/room/tempestincident
+8,Boogeyman 1,A new threat actor emerges from the wild using the name Boogeyman. Are you afraid of the Boogeyman?,Medium,https://tryhackme.com/room/boogeyman1
+8,Intro to Logs,"Learn the fundamentals of logging, data sources, collection methods and principles to step into the log analysis world.",Easy,https://tryhackme.com/room/introtologs
+8,Boogeyman 2,The Boogeyman is back. Are you still afraid of the Boogeyman?,Medium,https://tryhackme.com/room/boogeyman2
+8,Boogeyman 3,The Boogeyman emerges from the darkness again.,Medium,https://tryhackme.com/room/boogeyman3
+8,Log Analysis with SIEM,Learn how SIEM solutions can be used to detect and analyse malicious behaviour.,Medium,https://tryhackme.com/room/loganalysiswithsiem
+8,IP and Domain Threat Intel,A look into enriching IP and domain insights with open source threat intelligence.,Medium,https://tryhackme.com/room/ipanddomainthreatintel
+8,Invite Only,"Extract insight from a set of flagged artefacts, and distil the information into usable threat intelligence.",Easy,https://tryhackme.com/room/invite-only
+8,Alert Triage With Splunk,Use Splunk to triage alerts and investigate malicious activity efficiently.,Medium,https://tryhackme.com/room/alerttriagewithsplunk
+8,Alert Triage With Elastic,Investigate alerts with Elastic by analyzing logs and spotting threats.,Medium,https://tryhackme.com/room/alerttriagewithelastic
+8,AWS Security Logging,Dive into various AWS log sources and learn how they can help your SOC team.,Medium,https://tryhackme.com/room/awssecuritylogging
